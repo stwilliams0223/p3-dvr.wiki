@@ -54,4 +54,8 @@ Search for a program by name or browse from TV Listings.
 Find the program you want to record and click "Record to my Cox DVR".
 [http://www.cox.com/myconnection/watch/entertainment/tv-listings/remote-dvr-info.cox](http://www.cox.com/myconnection/watch/entertainment/tv-listings/remote-dvr-info.cox)
 
+## design ideas - image in background
+
+![](http://cdn0.sbnation.com/assets/3732655/Xbox_One_Verizon_App_ChannelDetailScreen.png)
+
 
