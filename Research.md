@@ -58,4 +58,6 @@ Find the program you want to record and click "Record to my Cox DVR".
 
 ![](http://cdn0.sbnation.com/assets/3732655/Xbox_One_Verizon_App_ChannelDetailScreen.png)
 
+## watch show inspiration
 
+![](https://s2.mzstatic.com/r30/Purple3/v4/f7/72/16/f77216ce-a918-c0ab-53cb-807ef5f4e171/screen322x572.jpeg)
